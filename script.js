@@ -1,0 +1,203 @@
+/* Wonderful Cactus: language switch, mobile menu, filters, scroll reveal, contact form */
+
+// ===== Translations =====
+// English text is read from index.html, so only Thai needs to be listed here.
+// To change wording: edit English in index.html, Thai below (same key as data-i18n).
+const TH = {
+  "nav.collection": "คอลเลกชัน",
+  "nav.care": "วิธีดูแล",
+  "nav.about": "เกี่ยวกับเรา",
+  "nav.contact": "ติดต่อเรา",
+
+  "hero.eyebrow": "ต้นไม้เล็ก ๆ ความสุขใหญ่ ๆ",
+  "hero.title": 'เติม<span class="rainbow">สีสัน</span>ให้บ้านของคุณ',
+  "hero.lead": "แคคตัสคัดพิเศษในกระถางสีสดใส น่ารัก ดูแลง่าย พร้อมเติมความสดชื่นให้ทุกมุมของบ้านและที่ทำงาน",
+  "hero.cta1": "ดูคอลเลกชัน",
+  "hero.cta2": "คุยกับเรา",
+
+  "strip.1": "คัดด้วยมือทุกต้น",
+  "strip.2": "กระถางหลากสี",
+  "strip.3": "แพ็กอย่างดี ปลอดภัย",
+  "strip.4": "ให้คำแนะนำการดูแลอย่างเป็นกันเอง",
+
+  "col.eyebrow": "คอลเลกชันของเรา",
+  "col.title": "ค้นหาเพื่อนหนามที่ใช่สำหรับคุณ",
+  "filter.all": "ทั้งหมด",
+  "filter.easy": "เหมาะสำหรับมือใหม่",
+  "filter.bloom": "ออกดอก",
+  "filter.rare": "พิเศษ",
+
+  "p1.name": "ถังทอง",
+  "p1.desc": "แคคตัสทรงกลมหนามสีทองสดใส โตช้าและแข็งแรงทนทานมาก",
+  "p2.name": "หูกระต่าย",
+  "p2.desc": "ลำต้นแบนน่ารักงอกออกมาเหมือนหูกระต่าย สนุกและมีเอกลักษณ์",
+  "p3.name": "แคคตัสหัวสี",
+  "p3.desc": "ยอดสีแดง ส้ม หรือชมพูสดบนฐานสีเขียว สะดุดตาทุกครั้งที่มอง",
+  "p4.name": "แอสโตรไฟตัม",
+  "p4.desc": "รูปร่างเหมือนดาวดวงเล็กที่มีจุดสีขาว ออกดอกสีเหลืองสดใส",
+  "p5.name": "แมมมิลลาเรีย",
+  "p5.desc": "ทรงโดมน่ารัก สวมมงกุฎดอกเล็ก ๆ สีชมพู ชอบแดดริมหน้าต่าง",
+  "p6.name": "ปราสาทนางฟ้า",
+  "p6.desc": "ยอดเล็ก ๆ หลายยอดเหมือนปราสาทในนิทาน เหมาะวางบนโต๊ะทำงาน",
+
+  "care.eyebrow": "ดูแลง่ายนิดเดียว",
+  "care.title": "4 ขั้นตอนง่าย ๆ ให้แคคตัสมีความสุข",
+  "care.1.t": "แสงแดดเยอะ ๆ",
+  "care.1.d": "วางไว้ใกล้หน้าต่างที่สว่าง แคคตัสส่วนใหญ่ชอบแดดอย่างน้อยวันละ 4 ชั่วโมง",
+  "care.2.t": "รดน้ำน้อยดีกว่ามาก",
+  "care.2.d": "รดน้ำเมื่อดินแห้งสนิทเท่านั้น ช่วงหน้าฝนให้รดน้อยลงอีก",
+  "care.3.t": "ดินโปร่ง ระบายน้ำดี",
+  "care.3.d": "ใช้ดินผสมสำหรับแคคตัสที่ระบายน้ำได้เร็ว รากจะได้ไม่แช่น้ำ",
+  "care.4.t": "กระถางต้องมีรู",
+  "care.4.d": "รูระบายน้ำช่วยให้น้ำส่วนเกินไหลออก แคคตัสจึงแข็งแรง",
+
+  "about.eyebrow": "เรื่องราวของเรา",
+  "about.title": "ปลูกด้วยใจ แบ่งปันด้วยความสุข",
+  "about.p1": "Wonderful Cactus เริ่มต้นจากคอลเลกชันเล็ก ๆ และความรักที่มีต่อต้นไม้ที่ทั้งแข็งแกร่งและสวยงามชนิดนี้ วันนี้เราคัดแคคตัสทุกต้นด้วยตัวเอง และจับคู่กับกระถางสีสดใส",
+  "about.p2": "ไม่ว่านี่จะเป็นต้นไม้ต้นแรกของคุณ หรือคุณกำลังสะสมคอลเลกชัน เราพร้อมช่วยคุณเลือกต้นที่ใช่และดูแลให้เติบโตอย่างสวยงาม",
+
+  "contact.eyebrow": "ทักทายเราได้เลย",
+  "contact.title": "พร้อมพาแคคตัสกลับบ้านหรือยัง?",
+  "contact.lead": "ส่งข้อความหาเรา แล้วเราจะช่วยเลือกแคคตัสที่เหมาะกับคุณ แจ้งราคา และจัดการเรื่องการจัดส่งให้",
+  "contact.line": "LINE: @your-line-id",
+  "contact.fb": "Facebook: Wonderful Cactus",
+  "contact.phone": "โทร: 0XX-XXX-XXXX",
+
+  "form.name": "ชื่อของคุณ",
+  "form.contact": "เบอร์โทรหรือ LINE ID",
+  "form.message": "ข้อความ",
+  "form.send": "ส่งข้อความ",
+
+  "footer.rights": "สงวนลิขสิทธิ์",
+  "footer.top": "กลับขึ้นด้านบน ↑",
+};
+
+// Messages that only appear from JavaScript (not in the HTML)
+const MESSAGES = {
+  en: {
+    "form.error": "Please fill in every field.",
+    // The form is not connected to anything yet: be honest with visitors until it is.
+    "form.preview": "Thanks! This form is a preview and is not connected yet, so nothing was sent. Please contact us on LINE for now.",
+  },
+  th: {
+    "form.error": "กรุณากรอกข้อมูลให้ครบทุกช่อง",
+    "form.preview": "ขอบคุณ! แบบฟอร์มนี้ยังเป็นตัวอย่างและยังไม่ได้เชื่อมต่อระบบ ข้อความจึงยังไม่ถูกส่ง กรุณาติดต่อเราทาง LINE ไปก่อน",
+  },
+};
+
+const STORAGE_KEY = "wc-lang";
+const i18nEls = document.querySelectorAll("[data-i18n]");
+const EN = {};
+i18nEls.forEach((el) => { EN[el.dataset.i18n] ??= el.innerHTML; });
+
+let currentLang = "en";
+
+function t(key) {
+  return MESSAGES[currentLang][key];
+}
+
+function setLanguage(lang) {
+  currentLang = lang === "th" ? "th" : "en";
+  const dict = currentLang === "th" ? TH : EN;
+
+  i18nEls.forEach((el) => {
+    const text = dict[el.dataset.i18n];
+    if (text !== undefined) el.innerHTML = text;
+  });
+
+  document.documentElement.lang = currentLang;
+  document.querySelectorAll(".lang-switch button").forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.lang === currentLang));
+  });
+
+  // Re-translate a visible form message, if any
+  const note = document.querySelector(".form-note");
+  if (note.dataset.key) note.textContent = t(note.dataset.key);
+
+  try { localStorage.setItem(STORAGE_KEY, currentLang); } catch (e) { /* storage blocked: fine */ }
+}
+
+function initialLanguage() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY);
+    if (saved) return saved;
+  } catch (e) { /* ignore */ }
+  return (navigator.language || "").toLowerCase().startsWith("th") ? "th" : "en";
+}
+
+document.querySelectorAll(".lang-switch button").forEach((btn) => {
+  btn.addEventListener("click", () => setLanguage(btn.dataset.lang));
+});
+
+// ===== Mobile menu =====
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
+
+function closeMenu() {
+  menuBtn.setAttribute("aria-expanded", "false");
+  navLinks.classList.remove("is-open");
+}
+
+menuBtn.addEventListener("click", () => {
+  const open = menuBtn.getAttribute("aria-expanded") === "true";
+  menuBtn.setAttribute("aria-expanded", String(!open));
+  navLinks.classList.toggle("is-open", !open);
+});
+navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", closeMenu));
+
+// ===== Collection filters =====
+const chips = document.querySelectorAll(".chip");
+const cards = document.querySelectorAll(".card");
+
+chips.forEach((chip) => {
+  chip.addEventListener("click", () => {
+    const filter = chip.dataset.filter;
+    chips.forEach((c) => c.classList.toggle("is-active", c === chip));
+    cards.forEach((card) => {
+      const tags = card.dataset.tags.split(" ");
+      const show = filter === "all" || tags.includes(filter);
+      card.classList.toggle("is-hidden", !show);
+      if (show) card.classList.add("is-visible");
+    });
+  });
+});
+
+// ===== Scroll reveal =====
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealEls.forEach((el) => io.observe(el));
+} else {
+  revealEls.forEach((el) => el.classList.add("is-visible"));
+}
+
+// ===== Contact form =====
+// TODO: connect to a real service (e.g. Formspree or Google Forms)
+const form = document.querySelector(".contact-form");
+const note = form.querySelector(".form-note");
+
+form.addEventListener("submit", (e) => {
+  e.preventDefault();
+  let ok = true;
+  form.querySelectorAll("input, textarea").forEach((field) => {
+    const empty = !field.value.trim();
+    field.classList.toggle("is-invalid", empty);
+    if (empty) ok = false;
+  });
+
+  note.dataset.key = ok ? "form.preview" : "form.error";
+  note.classList.toggle("is-error", !ok);
+  note.textContent = t(note.dataset.key);
+  if (ok) form.reset();
+});
+
+// ===== Start =====
+document.getElementById("year").textContent = new Date().getFullYear();
+setLanguage(initialLanguage());

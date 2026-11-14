@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wonderful Cactus</title>
+  <meta name="description" content="Wonderful Cactus: hand-picked, colourful cacti for your home.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='26' y='8' width='14' height='40' rx='7' fill='%232bb673'/%3E%3Crect x='12' y='20' width='10' height='18' rx='5' fill='%232bb673'/%3E%3Crect x='44' y='16' width='10' height='18' rx='5' fill='%232bb673'/%3E%3Cpath d='M14 46h36l-4 14H18z' fill='%23ff4f8b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="logo" aria-label="Wonderful Cactus">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="26" y="8" width="14" height="40" rx="7" fill="#2bb673"/>
+          <rect x="12" y="20" width="10" height="18" rx="5" fill="#2bb673"/>
+          <rect x="18" y="30" width="10" height="7" fill="#2bb673"/>
+          <rect x="44" y="16" width="10" height="18" rx="5" fill="#2bb673"/>
+          <rect x="38" y="26" width="10" height="7" fill="#2bb673"/>
+          <circle cx="33" cy="9" r="5" fill="#ff4f8b"/>
+          <path d="M14 46h36l-4 14H18z" fill="#ff9f1c"/>
+        </svg>
+        <span>Wonderful <b>Cactus</b></span>
+      </a>
+
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#collection" data-i18n="nav.collection">Collection</a></li>
+        <li><a href="#care" data-i18n="nav.care">Care tips</a></li>
+        <li><a href="#about" data-i18n="nav.about">About us</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="th" aria-pressed="false">ไทย</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Little plants, big happiness</p>
+          <h1 data-i18n="hero.title">Bring a splash of <span class="rainbow">colour</span> home</h1>
+          <p class="lead" data-i18n="hero.lead">Hand-picked cacti in cheerful pots. Easy to love, easy to care for, and ready to brighten any corner of your home or office.</p>
+          <div class="hero-cta">
+            <a href="#collection" class="btn btn-primary" data-i18n="hero.cta1">Explore the collection</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Talk to us</a>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 420 380">
+            <!-- sun -->
+            <circle cx="330" cy="70" r="46" fill="#ffd23f"/>
+            <!-- tall cactus, pink pot -->
+            <g class="sway">
+              <rect x="180" y="60" width="54" height="210" rx="27" fill="#2bb673"/>
+              <rect x="128" y="120" width="36" height="90" rx="18" fill="#26a467"/>
+              <rect x="150" y="180" width="40" height="22" fill="#26a467"/>
+              <rect x="250" y="100" width="36" height="80" rx="18" fill="#26a467"/>
+              <rect x="226" y="150" width="40" height="22" fill="#26a467"/>
+              <path d="M207 80v170M193 90v150M221 90v150" stroke="#1d8f58" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="207" cy="58" r="16" fill="#ff4f8b"/>
+              <circle cx="207" cy="58" r="6" fill="#ffd23f"/>
+            </g>
+            <path d="M150 262h114l-14 96h-86z" fill="#ff4f8b"/>
+            <rect x="142" y="254" width="130" height="20" rx="8" fill="#ff74a6"/>
+            <!-- barrel, purple pot -->
+            <ellipse cx="80" cy="282" rx="48" ry="40" fill="#3cc47f"/>
+            <path d="M80 244v76M58 250c-8 20-8 44 0 66M102 250c8 20 8 44 0 66" stroke="#26a467" stroke-width="3" fill="none"/>
+            <circle cx="80" cy="244" r="9" fill="#ff9f1c"/>
+            <path d="M34 312h92l-10 50H44z" fill="#7b4dff"/>
+            <rect x="28" y="304" width="104" height="16" rx="7" fill="#9673ff"/>
+            <!-- moon cactus, teal pot -->
+            <rect x="330" y="240" width="22" height="70" rx="8" fill="#2bb673"/>
+            <circle cx="341" cy="226" r="28" fill="#ff9f1c"/>
+            <circle cx="331" cy="218" r="5" fill="#ffd23f"/>
+            <circle cx="352" cy="230" r="4" fill="#ffd23f"/>
+            <path d="M302 304h78l-9 56h-60z" fill="#00b8d9"/>
+            <rect x="296" y="296" width="90" height="16" rx="7" fill="#3fd0ea"/>
+            <!-- ground -->
+            <rect x="10" y="356" width="400" height="10" rx="5" fill="#ffd8a8"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Highlights strip ===== -->
+    <section class="strip">
+      <ul class="container strip-list">
+        <li class="reveal"><span class="dot dot-pink"></span><span data-i18n="strip.1">Hand-picked plants</span></li>
+        <li class="reveal"><span class="dot dot-orange"></span><span data-i18n="strip.2">Colourful pots</span></li>
+        <li class="reveal"><span class="dot dot-purple"></span><span data-i18n="strip.3">Safe, careful packing</span></li>
+        <li class="reveal"><span class="dot dot-teal"></span><span data-i18n="strip.4">Friendly care advice</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== Collection ===== -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="col.eyebrow">Our collection</p>
+          <h2 data-i18n="col.title">Find your perfect prickly friend</h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter">
+          <button type="button" class="chip is-active" data-filter="all" data-i18n="filter.all">All</button>
+          <button type="button" class="chip" data-filter="easy" data-i18n="filter.easy">Beginner friendly</button>
+          <button type="button" class="chip" data-filter="bloom" data-i18n="filter.bloom">Flowering</button>
+          <button type="button" class="chip" data-filter="rare" data-i18n="filter.rare">Special</button>
+        </div>
+
+        <div class="cards">
+          <!-- Golden Barrel -->
+          <article class="card reveal" data-tags="easy" style="--accent:#ffd23f">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <ellipse cx="60" cy="78" rx="34" ry="30" fill="#3cc47f"/>
+                <path d="M60 48v60M42 52c-7 16-7 36 0 52M78 52c7 16 7 36 0 52" stroke="#26a467" stroke-width="2.5" fill="none"/>
+                <g fill="#ffd23f"><circle cx="60" cy="56" r="2.5"/><circle cx="60" cy="72" r="2.5"/><circle cx="60" cy="88" r="2.5"/><circle cx="45" cy="64" r="2.5"/><circle cx="45" cy="82" r="2.5"/><circle cx="75" cy="64" r="2.5"/><circle cx="75" cy="82" r="2.5"/></g>
+                <path d="M28 100h64l-8 34H36z" fill="#ff9f1c"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#ffb54d"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p1.name">Golden Barrel</h3>
+            <p class="latin">Echinocactus grusonii</p>
+            <p data-i18n="p1.desc">A round, sunny cactus with golden spines. Slow growing and very hardy.</p>
+            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+          </article>
+
+          <!-- Bunny Ears -->
+          <article class="card reveal" data-tags="easy" style="--accent:#ff4f8b">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <ellipse cx="60" cy="80" rx="18" ry="22" fill="#3cc47f"/>
+                <ellipse cx="42" cy="52" rx="12" ry="16" fill="#3cc47f" transform="rotate(-20 42 52)"/>
+                <ellipse cx="78" cy="52" rx="12" ry="16" fill="#3cc47f" transform="rotate(20 78 52)"/>
+                <g fill="#fff3b0"><circle cx="54" cy="74" r="1.8"/><circle cx="66" cy="74" r="1.8"/><circle cx="60" cy="86" r="1.8"/><circle cx="54" cy="96" r="1.8"/><circle cx="66" cy="96" r="1.8"/><circle cx="40" cy="50" r="1.8"/><circle cx="46" cy="58" r="1.8"/><circle cx="80" cy="50" r="1.8"/><circle cx="74" cy="58" r="1.8"/></g>
+                <path d="M28 100h64l-8 34H36z" fill="#ff4f8b"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#ff74a6"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p2.name">Bunny Ears</h3>
+            <p class="latin">Opuntia microdasys</p>
+            <p data-i18n="p2.desc">Soft-looking pads that grow like little rabbit ears. Fun and full of character.</p>
+            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+          </article>
+
+          <!-- Moon Cactus -->
+          <article class="card reveal" data-tags="rare" style="--accent:#ff9f1c">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect x="52" y="62" width="16" height="40" rx="6" fill="#2bb673"/>
+                <circle cx="60" cy="50" r="22" fill="#ff5d3a"/>
+                <path d="M46 40c4 10 4 20 0 28M60 30v40M74 40c-4 10-4 20 0 28" stroke="#e0431f" stroke-width="2" fill="none"/>
+                <circle cx="54" cy="42" r="3" fill="#ffd23f"/><circle cx="68" cy="54" r="3" fill="#ffd23f"/>
+                <path d="M28 100h64l-8 34H36z" fill="#00b8d9"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#3fd0ea"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p3.name">Moon Cactus</h3>
+            <p class="latin">Gymnocalycium mihanovichii</p>
+            <p data-i18n="p3.desc">A bright red, orange or pink top on a green base. A real eye-catcher.</p>
+            <span class="tag" data-i18n="filter.rare">Special</span>
+          </article>
+
+          <!-- Star Cactus -->
+          <article class="card reveal" data-tags="bloom rare" style="--accent:#7b4dff">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <path d="M60 46c10 0 12 10 20 14s16 8 14 18-12 12-16 20-8 8-18 8-14-2-18-8-14-10-16-20 6-14 14-18 10-14 20-14z" fill="#4fae86"/>
+                <g fill="#ffffff" opacity=".85"><circle cx="52" cy="64" r="1.6"/><circle cx="68" cy="64" r="1.6"/><circle cx="60" cy="76" r="1.6"/><circle cx="46" cy="82" r="1.6"/><circle cx="74" cy="82" r="1.6"/><circle cx="56" cy="92" r="1.6"/><circle cx="66" cy="92" r="1.6"/><circle cx="80" cy="72" r="1.6"/><circle cx="40" cy="72" r="1.6"/></g>
+                <g transform="translate(60 44)"><circle r="9" fill="#ffd23f"/><circle r="4" fill="#ff9f1c"/></g>
+                <path d="M28 100h64l-8 34H36z" fill="#7b4dff"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#9673ff"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p4.name">Star Cactus</h3>
+            <p class="latin">Astrophytum asterias</p>
+            <p data-i18n="p4.desc">Shaped like a little star with white dots. Shows a cheerful yellow flower.</p>
+            <span class="tag" data-i18n="filter.bloom">Flowering</span>
+          </article>
+
+          <!-- Mammillaria -->
+          <article class="card reveal" data-tags="easy bloom" style="--accent:#ff4f8b">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <path d="M30 100c0-34 12-52 30-52s30 18 30 52z" fill="#3cc47f"/>
+                <g fill="#ff4f8b"><circle cx="40" cy="70" r="5"/><circle cx="52" cy="56" r="5"/><circle cx="68" cy="56" r="5"/><circle cx="80" cy="70" r="5"/><circle cx="60" cy="50" r="5"/></g>
+                <g fill="#ffd23f"><circle cx="40" cy="70" r="1.8"/><circle cx="52" cy="56" r="1.8"/><circle cx="68" cy="56" r="1.8"/><circle cx="80" cy="70" r="1.8"/><circle cx="60" cy="50" r="1.8"/></g>
+                <g fill="#e8fff2"><circle cx="50" cy="80" r="1.5"/><circle cx="60" cy="72" r="1.5"/><circle cx="70" cy="80" r="1.5"/><circle cx="60" cy="88" r="1.5"/></g>
+                <path d="M28 100h64l-8 34H36z" fill="#ffd23f"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#ffe27a"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p5.name">Pincushion</h3>
+            <p class="latin">Mammillaria spp.</p>
+            <p data-i18n="p5.desc">A cute dome that wears a crown of tiny pink flowers. Loves a sunny window.</p>
+            <span class="tag" data-i18n="filter.bloom">Flowering</span>
+          </article>
+
+          <!-- Fairy Castle -->
+          <article class="card reveal" data-tags="easy" style="--accent:#00b8d9">
+            <div class="card-art">
+              <svg viewBox="0 0 120 140" aria-hidden="true">
+                <rect x="54" y="30" width="12" height="72" rx="6" fill="#2bb673"/>
+                <rect x="40" y="50" width="11" height="52" rx="5.5" fill="#3cc47f"/>
+                <rect x="69" y="42" width="11" height="60" rx="5.5" fill="#3cc47f"/>
+                <rect x="30" y="68" width="9" height="34" rx="4.5" fill="#26a467"/>
+                <rect x="82" y="62" width="9" height="40" rx="4.5" fill="#26a467"/>
+                <path d="M60 34v64M45.5 54v44M74.5 46v52" stroke="#1d8f58" stroke-width="1.6"/>
+                <path d="M28 100h64l-8 34H36z" fill="#2bb673"/><rect x="24" y="94" width="72" height="12" rx="5" fill="#5fd39a"/>
+              </svg>
+            </div>
+            <h3 data-i18n="p6.name">Fairy Castle</h3>
+            <p class="latin">Acanthocereus tetragonus</p>
+            <p data-i18n="p6.desc">Many little towers that look like a castle from a storybook. Great for desks.</p>
+            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Care tips ===== -->
+    <section class="section care" id="care">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="care.eyebrow">Care made simple</p>
+          <h2 data-i18n="care.title">Four easy steps to a happy cactus</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal" style="--accent:#ffd23f">
+            <span class="step-num">1</span>
+            <h3 data-i18n="care.1.t">Lots of light</h3>
+            <p data-i18n="care.1.d">Place it near a bright window. Most cacti enjoy at least 4 hours of sun a day.</p>
+          </li>
+          <li class="step reveal" style="--accent:#00b8d9">
+            <span class="step-num">2</span>
+            <h3 data-i18n="care.2.t">Water less, not more</h3>
+            <p data-i18n="care.2.d">Water only when the soil is completely dry. In the rainy season, water even less.</p>
+          </li>
+          <li class="step reveal" style="--accent:#ff9f1c">
+            <span class="step-num">3</span>
+            <h3 data-i18n="care.3.t">Gritty soil</h3>
+            <p data-i18n="care.3.d">Use a fast-draining cactus mix so the roots never sit in water.</p>
+          </li>
+          <li class="step reveal" style="--accent:#ff4f8b">
+            <span class="step-num">4</span>
+            <h3 data-i18n="care.4.t">A pot with a hole</h3>
+            <p data-i18n="care.4.d">A drainage hole lets extra water escape and keeps your cactus healthy.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-badge reveal" aria-hidden="true">
+          <div class="badge-ring">
+            <span>Wonderful</span>
+            <strong>Cactus</strong>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">Our story</p>
+          <h2 data-i18n="about.title">Grown with love, shared with joy</h2>
+          <p data-i18n="about.p1">Wonderful Cactus started with a small collection and a big love for these tough, beautiful plants. Today we choose every cactus by hand and pair it with a bright, happy pot.</p>
+          <p data-i18n="about.p2">Whether it is your very first plant or you are growing a collection, we are here to help you find the right one and keep it thriving.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Say hello</p>
+          <h2 data-i18n="contact.title">Ready to bring one home?</h2>
+          <p data-i18n="contact.lead">Send us a message and we will help you choose the right cactus, check prices and arrange delivery.</p>
+          <!-- TODO: replace these placeholders with real contact details -->
+          <ul class="contact-list">
+            <li><span class="dot dot-teal"></span><span data-i18n="contact.line">LINE: @your-line-id</span></li>
+            <li><span class="dot dot-pink"></span><span data-i18n="contact.fb">Facebook: Wonderful Cactus</span></li>
+            <li><span class="dot dot-orange"></span><span data-i18n="contact.phone">Phone: 0XX-XXX-XXXX</span></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" novalidate>
+          <label>
+            <span data-i18n="form.name">Your name</span>
+            <input type="text" name="name" required autocomplete="name">
+          </label>
+          <label>
+            <span data-i18n="form.contact">Phone or LINE ID</span>
+            <input type="text" name="contact" required>
+          </label>
+          <label>
+            <span data-i18n="form.message">Message</span>
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary" data-i18n="form.send">Send message</button>
+          <p class="form-note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Wonderful Cactus. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
