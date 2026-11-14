@@ -36,8 +36,10 @@
 
       <ul class="nav-links" id="nav-links">
         <li><a href="#collection" data-i18n="nav.collection">Collection</a></li>
+        <li><a href="#order" data-i18n="nav.order">How to order</a></li>
         <li><a href="#care" data-i18n="nav.care">Care tips</a></li>
         <li><a href="#about" data-i18n="nav.about">About us</a></li>
+        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
         <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
 
@@ -142,6 +144,7 @@
             <h3 data-i18n="p1.name">Golden Barrel</h3>
             <p class="latin">Echinocactus grusonii</p>
             <p data-i18n="p1.desc">A round, sunny cactus with golden spines. Slow growing and very hardy.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
           </article>
 
@@ -159,6 +162,7 @@
             <h3 data-i18n="p2.name">Bunny Ears</h3>
             <p class="latin">Opuntia microdasys</p>
             <p data-i18n="p2.desc">Soft-looking pads that grow like little rabbit ears. Fun and full of character.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
           </article>
 
@@ -176,6 +180,7 @@
             <h3 data-i18n="p3.name">Moon Cactus</h3>
             <p class="latin">Gymnocalycium mihanovichii</p>
             <p data-i18n="p3.desc">A bright red, orange or pink top on a green base. A real eye-catcher.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.rare">Special</span>
           </article>
 
@@ -192,6 +197,7 @@
             <h3 data-i18n="p4.name">Star Cactus</h3>
             <p class="latin">Astrophytum asterias</p>
             <p data-i18n="p4.desc">Shaped like a little star with white dots. Shows a cheerful yellow flower.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.bloom">Flowering</span>
           </article>
 
@@ -209,6 +215,7 @@
             <h3 data-i18n="p5.name">Pincushion</h3>
             <p class="latin">Mammillaria spp.</p>
             <p data-i18n="p5.desc">A cute dome that wears a crown of tiny pink flowers. Loves a sunny window.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.bloom">Flowering</span>
           </article>
 
@@ -228,9 +235,63 @@
             <h3 data-i18n="p6.name">Fairy Castle</h3>
             <p class="latin">Acanthocereus tetragonus</p>
             <p data-i18n="p6.desc">Many little towers that look like a castle from a storybook. Great for desks.</p>
+            <p class="price">฿XXX</p> <!-- TODO: price -->
             <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== How to order ===== -->
+    <!-- TODO: replace the [bracketed] and X placeholders here AND in script.js (keys order.*) -->
+    <section class="section order" id="order">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="order.eyebrow">Easy ordering</p>
+          <h2 data-i18n="order.title">How to order</h2>
+          <p class="lead" data-i18n="order.lead">Four simple steps from our garden to your door.</p>
+        </div>
+        <ol class="steps">
+          <li class="step reveal" style="--accent:#ff4f8b">
+            <span class="step-num">1</span>
+            <h3 data-i18n="order.1.t">Choose your cactus</h3>
+            <p data-i18n="order.1.d">Browse the collection and note the ones you love.</p>
+          </li>
+          <li class="step reveal" style="--accent:#2bb673">
+            <span class="step-num">2</span>
+            <h3 data-i18n="order.2.t">Message us on LINE</h3>
+            <p data-i18n="order.2.d">Send us the names. We will confirm the price, stock and shipping cost.</p>
+          </li>
+          <li class="step reveal" style="--accent:#ffd23f">
+            <span class="step-num">3</span>
+            <h3 data-i18n="order.3.t">Make payment</h3>
+            <p data-i18n="order.3.d">Pay by [payment method] and send us the payment slip.</p>
+          </li>
+          <li class="step reveal" style="--accent:#7b4dff">
+            <span class="step-num">4</span>
+            <h3 data-i18n="order.4.t">Receive your cactus</h3>
+            <p data-i18n="order.4.d">We pack it carefully and ship within [X] days.</p>
+          </li>
+        </ol>
+
+        <dl class="info-grid reveal">
+          <div class="info" style="--accent:#00b8d9">
+            <dt data-i18n="order.area.t">Delivery area</dt>
+            <dd data-i18n="order.area.d">[delivery area]</dd>
+          </div>
+          <div class="info" style="--accent:#ff9f1c">
+            <dt data-i18n="order.ship.t">Shipping</dt>
+            <dd data-i18n="order.ship.d">฿XX via [courier name]</dd>
+          </div>
+          <div class="info" style="--accent:#2bb673">
+            <dt data-i18n="order.time.t">Delivery time</dt>
+            <dd data-i18n="order.time.d">X–X days</dd>
+          </div>
+          <div class="info" style="--accent:#ff4f8b">
+            <dt data-i18n="order.pay.t">Payment</dt>
+            <dd data-i18n="order.pay.d">[bank transfer / PromptPay]</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
@@ -284,6 +345,39 @@
       </div>
     </section>
 
+    <!-- ===== FAQ ===== -->
+    <!-- TODO: replace the [bracketed] and X placeholders here AND in script.js (keys faq.*) -->
+    <section class="section faq" id="faq">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="faq.eyebrow">Good to know</p>
+          <h2 data-i18n="faq.title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.1.q">What if my cactus arrives damaged?</summary>
+            <p data-i18n="faq.1.a">Send us a photo of the parcel and the plant within [X] days of delivery, and we will [replace it / refund you].</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.2.q">How do I pay?</summary>
+            <p data-i18n="faq.2.a">We accept [payment methods]. Send us the payment slip on LINE and we will confirm your order.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.3.q">How big are the plants?</summary>
+            <p data-i18n="faq.3.a">Most of our cacti are about [X–X] cm tall, including the pot. Every plant is a little different, so ask us for a photo before you buy.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.4.q">Are cacti safe for pets and children?</summary>
+            <p data-i18n="faq.4.a">Most cacti are not poisonous, but their spines can hurt. Keep them on a shelf out of reach of curious paws and small hands.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq.5.q">Do you do gifts or bulk orders?</summary>
+            <p data-i18n="faq.5.a">Yes! Tell us the occasion and how many plants you need, and we will [gift wrapping / bulk discount details].</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== Contact ===== -->
     <section class="section contact" id="contact">
       <div class="container contact-grid">
@@ -325,6 +419,14 @@
       <a href="#top" data-i18n="footer.top">Back to top ↑</a>
     </div>
   </footer>
+
+  <!-- Floating LINE button. TODO: replace @your-line-id with the real LINE ID -->
+  <a class="line-fab" href="https://line.me/R/ti/p/@your-line-id" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z" fill="currentColor"/>
+    </svg>
+    <span data-i18n="fab.line">Chat on LINE</span>
+  </a>
 
   <script src="script.js"></script>
 </body>
