@@ -1,2 +1,5 @@
 # Private working notes (business plans, council verdicts). Never publish: this repo is public.
 active/
+
+# Dependencies (run npm install)
+node_modules/

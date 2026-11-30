@@ -5,126 +5,100 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Wonderful Cactus</title>
   <meta name="description" content="Wonderful Cactus: hand-picked Astrophytum and Gymnocalycium cacti for your home.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='26' y='8' width='14' height='40' rx='7' fill='%232bb673'/%3E%3Crect x='12' y='20' width='10' height='18' rx='5' fill='%232bb673'/%3E%3Crect x='44' y='16' width='10' height='18' rx='5' fill='%232bb673'/%3E%3Cpath d='M14 46h36l-4 14H18z' fill='%23ff4f8b'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='26' y='8' width='14' height='40' rx='7' fill='%233d7457'/%3E%3Crect x='12' y='20' width='10' height='18' rx='5' fill='%233d7457'/%3E%3Crect x='44' y='16' width='10' height='18' rx='5' fill='%233d7457'/%3E%3Cpath d='M14 46h36l-4 14H18z' fill='%23c4673f'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@400;500;600&family=Prompt:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500&family=Noto+Serif+Thai:wght@500;600&display=swap" rel="stylesheet">
+  <!-- Built from src/input.css with `npm run build`. Do not edit assets/site.css by hand. -->
+  <link rel="stylesheet" href="assets/site.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
   <!-- ===== Header ===== -->
-  <header class="header" id="top">
-    <nav class="nav container">
-      <a href="#top" class="logo" aria-label="Wonderful Cactus">
-        <svg viewBox="0 0 64 64" aria-hidden="true">
-          <rect x="26" y="8" width="14" height="40" rx="7" fill="#2bb673"/>
-          <rect x="12" y="20" width="10" height="18" rx="5" fill="#2bb673"/>
-          <rect x="18" y="30" width="10" height="7" fill="#2bb673"/>
-          <rect x="44" y="16" width="10" height="18" rx="5" fill="#2bb673"/>
-          <rect x="38" y="26" width="10" height="7" fill="#2bb673"/>
-          <circle cx="33" cy="9" r="5" fill="#ff4f8b"/>
-          <path d="M14 46h36l-4 14H18z" fill="#ff9f1c"/>
+  <header class="sticky top-0 z-50 border-b border-sand-200 bg-sand-100/85 backdrop-blur-md" id="top">
+    <nav class="relative mx-auto flex h-[72px] w-[min(1180px,100%-40px)] items-center gap-3 min-[1080px]:gap-8">
+      <a href="#top" class="flex items-center gap-2.5 font-serif text-xl no-underline" aria-label="Wonderful Cactus">
+        <svg class="size-9" viewBox="0 0 64 64" aria-hidden="true">
+          <rect x="26" y="8" width="14" height="40" rx="7" fill="#3d7457"/>
+          <rect x="12" y="20" width="10" height="18" rx="5" fill="#3d7457"/>
+          <rect x="18" y="30" width="10" height="7" fill="#3d7457"/>
+          <rect x="44" y="16" width="10" height="18" rx="5" fill="#3d7457"/>
+          <rect x="38" y="26" width="10" height="7" fill="#3d7457"/>
+          <circle cx="33" cy="9" r="5" fill="#e9b48f"/>
+          <path d="M14 46h36l-4 14H18z" fill="#c4673f"/>
         </svg>
-        <span>Wonderful <b>Cactus</b></span>
+        <span class="max-[520px]:hidden">Wonderful <b class="font-semibold text-cactus-700">Cactus</b></span>
       </a>
 
-      <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
+      <button class="menu-btn group order-3 grid cursor-pointer gap-[5px] p-2.5 min-[1080px]:hidden" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="block h-0.5 w-6 rounded bg-ink transition group-aria-expanded:translate-y-[7px] group-aria-expanded:rotate-45"></span>
+        <span class="block h-0.5 w-6 rounded bg-ink transition group-aria-expanded:opacity-0"></span>
+        <span class="block h-0.5 w-6 rounded bg-ink transition group-aria-expanded:-translate-y-[7px] group-aria-expanded:-rotate-45"></span>
       </button>
 
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#collection" data-i18n="nav.collection">Collection</a></li>
-        <li><a href="#order" data-i18n="nav.order">How to order</a></li>
-        <li><a href="#care" data-i18n="nav.care">Care tips</a></li>
-        <li><a href="#about" data-i18n="nav.about">About us</a></li>
-        <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
-        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      <ul class="nav-links absolute -inset-x-5 top-full m-0 max-h-0 list-none overflow-hidden bg-sand-100 p-0 shadow-lg transition-[max-height] duration-300 [&.is-open]:max-h-[440px] [&_a]:block [&_a]:px-6 [&_a]:py-3.5 min-[1080px]:static min-[1080px]:ml-auto min-[1080px]:flex min-[1080px]:max-h-none min-[1080px]:gap-7 min-[1080px]:bg-transparent min-[1080px]:shadow-none min-[1080px]:[&_a]:p-0" id="nav-links">
+        <li><a class="no-underline transition hover:text-cactus-700" href="#collection" data-i18n="nav.collection">Collection</a></li>
+        <li><a class="no-underline transition hover:text-cactus-700" href="#order" data-i18n="nav.order">How to order</a></li>
+        <li><a class="no-underline transition hover:text-cactus-700" href="#care" data-i18n="nav.care">Care tips</a></li>
+        <li><a class="no-underline transition hover:text-cactus-700" href="#about" data-i18n="nav.about">About us</a></li>
+        <li><a class="no-underline transition hover:text-cactus-700" href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        <li><a class="no-underline transition hover:text-cactus-700" href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
 
-      <div class="lang-switch" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="th" aria-pressed="false">ไทย</button>
+      <div class="lang-switch ml-auto flex rounded-full border border-sand-300 bg-sand-50 p-[3px] min-[1080px]:ml-0" role="group" aria-label="Language">
+        <button class="cursor-pointer rounded-full px-3.5 py-1 text-sm text-muted transition aria-pressed:bg-cactus-700 aria-pressed:text-sand-50" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="cursor-pointer rounded-full px-3.5 py-1 text-sm text-muted transition aria-pressed:bg-cactus-700 aria-pressed:text-sand-50" type="button" data-lang="th" aria-pressed="false">ไทย</button>
       </div>
     </nav>
   </header>
 
   <main>
     <!-- ===== Hero ===== -->
-    <section class="hero">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-
-      <div class="container hero-grid">
-        <div class="hero-text reveal">
+    <section class="py-12 md:py-20">
+      <div class="mx-auto grid w-[min(1180px,100%-40px)] items-center gap-12 md:grid-cols-[1.05fr_1fr] lg:gap-20">
+        <div class="reveal">
           <p class="eyebrow" data-i18n="hero.eyebrow">Little plants, big happiness</p>
-          <h1 data-i18n="hero.title">Bring a splash of <span class="rainbow">colour</span> home</h1>
+          <h1 class="mb-6 text-[2.5rem] leading-[1.15] sm:text-5xl lg:text-[3.75rem]" data-i18n="hero.title">Bring a splash of <span class="rainbow">colour</span> home</h1>
           <p class="lead" data-i18n="hero.lead">Hand-picked Astrophytum and Gymnocalycium in cheerful pots. Easy to love, easy to care for, and ready to brighten any corner of your home or office.</p>
-          <div class="hero-cta">
+          <div class="mt-9 flex flex-wrap gap-3">
             <a href="#collection" class="btn btn-primary" data-i18n="hero.cta1">Explore the collection</a>
             <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Talk to us</a>
           </div>
         </div>
 
-        <div class="hero-art reveal" aria-hidden="true">
-          <svg viewBox="0 0 420 380">
-            <!-- sun -->
-            <circle cx="330" cy="70" r="46" fill="#ffd23f"/>
-            <!-- tall cactus, pink pot -->
-            <g class="sway">
-              <rect x="180" y="60" width="54" height="210" rx="27" fill="#2bb673"/>
-              <rect x="128" y="120" width="36" height="90" rx="18" fill="#26a467"/>
-              <rect x="150" y="180" width="40" height="22" fill="#26a467"/>
-              <rect x="250" y="100" width="36" height="80" rx="18" fill="#26a467"/>
-              <rect x="226" y="150" width="40" height="22" fill="#26a467"/>
-              <path d="M207 80v170M193 90v150M221 90v150" stroke="#1d8f58" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="207" cy="58" r="16" fill="#ff4f8b"/>
-              <circle cx="207" cy="58" r="6" fill="#ffd23f"/>
-            </g>
-            <path d="M150 262h114l-14 96h-86z" fill="#ff4f8b"/>
-            <rect x="142" y="254" width="130" height="20" rx="8" fill="#ff74a6"/>
-            <!-- barrel, purple pot -->
-            <ellipse cx="80" cy="282" rx="48" ry="40" fill="#3cc47f"/>
-            <path d="M80 244v76M58 250c-8 20-8 44 0 66M102 250c8 20 8 44 0 66" stroke="#26a467" stroke-width="3" fill="none"/>
-            <circle cx="80" cy="244" r="9" fill="#ff9f1c"/>
-            <path d="M34 312h92l-10 50H44z" fill="#7b4dff"/>
-            <rect x="28" y="304" width="104" height="16" rx="7" fill="#9673ff"/>
-            <!-- moon cactus, teal pot -->
-            <rect x="330" y="240" width="22" height="70" rx="8" fill="#2bb673"/>
-            <circle cx="341" cy="226" r="28" fill="#ff9f1c"/>
-            <circle cx="331" cy="218" r="5" fill="#ffd23f"/>
-            <circle cx="352" cy="230" r="4" fill="#ffd23f"/>
-            <path d="M302 304h78l-9 56h-60z" fill="#00b8d9"/>
-            <rect x="296" y="296" width="90" height="16" rx="7" fill="#3fd0ea"/>
-            <!-- ground -->
-            <rect x="10" y="356" width="400" height="10" rx="5" fill="#ffd8a8"/>
-          </svg>
-        </div>
+        <!-- TODO: swap in a photo of your own plant when you have one -->
+        <figure class="reveal relative m-0 mx-auto w-full max-w-[520px]">
+          <div class="aspect-[4/5] overflow-hidden rounded-[2rem] bg-sand-200">
+            <img class="h-full w-full object-cover" src="images/astrophytum-asterias.jpg" width="960" height="970" alt="Astrophytum asterias, a flat green dome with white woolly dots, with a large creamy-yellow flower">
+          </div>
+          <figcaption class="absolute bottom-5 left-5 rounded-full bg-sand-50/90 px-4 py-1.5 text-sm text-muted italic backdrop-blur">Astrophytum asterias</figcaption>
+        </figure>
       </div>
     </section>
 
     <!-- ===== Highlights strip ===== -->
-    <section class="strip">
-      <ul class="container strip-list">
-        <li class="reveal"><span class="dot dot-pink"></span><span data-i18n="strip.1">Hand-picked plants</span></li>
-        <li class="reveal"><span class="dot dot-orange"></span><span data-i18n="strip.2">Colourful pots</span></li>
-        <li class="reveal"><span class="dot dot-purple"></span><span data-i18n="strip.3">Safe, careful packing</span></li>
-        <li class="reveal"><span class="dot dot-teal"></span><span data-i18n="strip.4">Friendly care advice</span></li>
+    <section class="border-y border-sand-200">
+      <ul class="mx-auto my-0 grid w-[min(1180px,100%-40px)] list-none grid-cols-2 gap-x-6 gap-y-3 px-0 py-6 text-sm text-muted lg:grid-cols-4 [&_li]:flex [&_li]:items-center [&_li]:gap-3">
+        <li class="reveal"><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="strip.1">Hand-picked plants</span></li>
+        <li class="reveal"><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="strip.2">Colourful pots</span></li>
+        <li class="reveal"><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="strip.3">Safe, careful packing</span></li>
+        <li class="reveal"><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="strip.4">Friendly care advice</span></li>
       </ul>
     </section>
 
     <!-- ===== Collection ===== -->
-    <section class="section" id="collection">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="col.eyebrow">Our collection</p>
-          <h2 data-i18n="col.title">Find your perfect prickly friend</h2>
-          <p class="lead" data-i18n="col.lead">We grow two families we love: star-shaped Astrophytum and free-flowering Gymnocalycium.</p>
+    <section class="py-20 md:py-28" id="collection">
+      <div class="mx-auto w-[min(1180px,100%-40px)]">
+        <div class="reveal mb-10 grid gap-6 md:grid-cols-2 md:items-end">
+          <div>
+            <p class="eyebrow" data-i18n="col.eyebrow">Our collection</p>
+            <h2 class="section-title m-0" data-i18n="col.title">Find your perfect prickly friend</h2>
+          </div>
+          <p class="lead m-0" data-i18n="col.lead">We grow two families we love: star-shaped Astrophytum and free-flowering Gymnocalycium.</p>
         </div>
 
-        <div class="filters reveal" role="group" aria-label="Filter">
+        <div class="reveal mb-10 flex flex-wrap gap-2" role="group" aria-label="Filter">
           <button type="button" class="chip is-active" data-filter="all" data-i18n="filter.all">All</button>
           <button type="button" class="chip" data-filter="astrophytum" data-i18n="filter.astro">Astrophytum</button>
           <button type="button" class="chip" data-filter="gymnocalycium" data-i18n="filter.gymno">Gymnocalycium</button>
@@ -132,154 +106,150 @@
         </div>
 
         <!-- Photos: see images/ and the credits in the footer. TODO: swap in photos of your own plants when you have them -->
-        <div class="cards">
+        <div class="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3 [&_h3]:m-0 [&_h3]:text-xl [&_.desc]:mb-4 [&_.desc]:text-muted">
           <!-- ===== Astrophytum ===== -->
-          <article class="card reveal" data-tags="astrophytum" style="--accent:#ffd23f">
+          <article class="card reveal group flex flex-col" data-tags="astrophytum">
             <div class="card-art"><img src="images/astrophytum-asterias.jpg" width="960" height="970" loading="lazy" alt="Astrophytum asterias, a flat green dome with white woolly dots, with a large creamy-yellow flower"></div>
             <h3 data-i18n="p1.name">Star Cactus</h3>
             <p class="latin">Astrophytum asterias</p>
-            <p data-i18n="p1.desc">A flat, spineless dome with eight soft ribs and white woolly dots. Big creamy-yellow flowers with a red heart.</p>
+            <p class="desc" data-i18n="p1.desc">A flat, spineless dome with eight soft ribs and white woolly dots. Big creamy-yellow flowers with a red heart.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.astro">Astrophytum</span>
+            <div><span class="tag" data-i18n="filter.astro">Astrophytum</span></div>
           </article>
 
-          <article class="card reveal" data-tags="astrophytum" style="--accent:#7b4dff">
+          <article class="card reveal group flex flex-col" data-tags="astrophytum">
             <div class="card-art"><img src="images/astrophytum-super-kabuto.jpg" width="960" height="720" loading="lazy" alt="Astrophytum asterias Super Kabuto, a dome covered in thick white flecks, with a pale yellow flower"></div>
             <h3 data-i18n="p2.name">Super Kabuto</h3>
             <p class="latin">Astrophytum asterias 'Super Kabuto'</p>
-            <p data-i18n="p2.desc">A Japanese-bred star cactus covered in thick, snowy-white flecks. Every plant has its own pattern.</p>
+            <p class="desc" data-i18n="p2.desc">A Japanese-bred star cactus covered in thick, snowy-white flecks. Every plant has its own pattern.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.astro">Astrophytum</span>
+            <div><span class="tag" data-i18n="filter.astro">Astrophytum</span></div>
           </article>
 
-          <article class="card reveal" data-tags="astrophytum easy" style="--accent:#00b8d9">
+          <article class="card reveal group flex flex-col" data-tags="astrophytum easy">
             <div class="card-art"><img src="images/astrophytum-myriostigma.jpg" width="960" height="720" loading="lazy" alt="Astrophytum myriostigma, a silver-speckled cactus with five broad ribs and no spines"></div>
             <h3 data-i18n="p3.name">Bishop's Cap</h3>
             <p class="latin">Astrophytum myriostigma</p>
-            <p data-i18n="p3.desc">Usually five sharp ribs with a fine silver speckle and no spines, just like a bishop's hat. Yellow flowers on top.</p>
+            <p class="desc" data-i18n="p3.desc">Usually five sharp ribs with a fine silver speckle and no spines, just like a bishop's hat. Yellow flowers on top.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.astro">Astrophytum</span>
-            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+            <div><span class="tag" data-i18n="filter.astro">Astrophytum</span><span class="tag" data-i18n="filter.easy">Beginner friendly</span></div>
           </article>
 
-          <article class="card reveal" data-tags="astrophytum" style="--accent:#ff9f1c">
+          <article class="card reveal group flex flex-col" data-tags="astrophytum">
             <div class="card-art"><img src="images/astrophytum-ornatum.jpg" width="960" height="808" loading="lazy" alt="Astrophytum ornatum, a tall ribbed column with silver bands and golden spines"></div>
             <h3 data-i18n="p4.name">Monk's Hood</h3>
             <p class="latin">Astrophytum ornatum</p>
-            <p data-i18n="p4.desc">The tallest Astrophytum, with silver bands on its ribs and golden spines. Grows into a striking column over the years.</p>
+            <p class="desc" data-i18n="p4.desc">The tallest Astrophytum, with silver bands on its ribs and golden spines. Grows into a striking column over the years.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.astro">Astrophytum</span>
+            <div><span class="tag" data-i18n="filter.astro">Astrophytum</span></div>
           </article>
 
-          <article class="card reveal" data-tags="astrophytum" style="--accent:#ff4f8b">
+          <article class="card reveal group flex flex-col" data-tags="astrophytum">
             <div class="card-art"><img src="images/astrophytum-capricorne.jpg" width="500" height="462" loading="lazy" style="object-position:50% 75%" alt="Astrophytum capricorne, a white-flecked cactus wrapped in long curly brown spines"></div>
             <h3 data-i18n="p5.name">Goat's Horn</h3>
             <p class="latin">Astrophytum capricorne</p>
-            <p data-i18n="p5.desc">A white-flecked body wrapped in long, curly spines that look like goat horns. Yellow flowers with a red centre.</p>
+            <p class="desc" data-i18n="p5.desc">A white-flecked body wrapped in long, curly spines that look like goat horns. Yellow flowers with a red centre.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.astro">Astrophytum</span>
+            <div><span class="tag" data-i18n="filter.astro">Astrophytum</span></div>
           </article>
 
           <!-- ===== Gymnocalycium ===== -->
-          <article class="card reveal" data-tags="gymnocalycium" style="--accent:#ff5d3a">
+          <article class="card reveal group flex flex-col" data-tags="gymnocalycium">
             <div class="card-art"><img src="images/gymnocalycium-hibotan.jpg" width="500" height="659" loading="lazy" style="object-position:50% 30%" alt="Moon cactus, a bright red Gymnocalycium top grafted onto a green base"></div>
             <h3 data-i18n="p6.name">Moon Cactus</h3>
             <p class="latin">Gymnocalycium mihanovichii 'Hibotan'</p>
-            <p data-i18n="p6.desc">A bright red, orange, pink or yellow top grafted on a green base. Loves bright light, but keep it out of harsh afternoon sun.</p>
+            <p class="desc" data-i18n="p6.desc">A bright red, orange, pink or yellow top grafted on a green base. Loves bright light, but keep it out of harsh afternoon sun.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.gymno">Gymnocalycium</span>
+            <div><span class="tag" data-i18n="filter.gymno">Gymnocalycium</span></div>
           </article>
 
-          <article class="card reveal" data-tags="gymnocalycium easy" style="--accent:#ff4f8b">
+          <article class="card reveal group flex flex-col" data-tags="gymnocalycium easy">
             <div class="card-art"><img src="images/gymnocalycium-mihanovichii.jpg" width="500" height="375" loading="lazy" alt="Gymnocalycium mihanovichii in bloom with a large pink flower and buds"></div>
             <h3 data-i18n="p7.name">Chin Cactus</h3>
             <p class="latin">Gymnocalycium mihanovichii</p>
-            <p data-i18n="p7.desc">A small banded globe that flowers easily, often with several blooms at once. A great first Gymnocalycium.</p>
+            <p class="desc" data-i18n="p7.desc">A small banded globe that flowers easily, often with several blooms at once. A great first Gymnocalycium.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.gymno">Gymnocalycium</span>
-            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+            <div><span class="tag" data-i18n="filter.gymno">Gymnocalycium</span><span class="tag" data-i18n="filter.easy">Beginner friendly</span></div>
           </article>
 
-          <article class="card reveal" data-tags="gymnocalycium easy" style="--accent:#c42a5f">
+          <article class="card reveal group flex flex-col" data-tags="gymnocalycium easy">
             <div class="card-art"><img src="images/gymnocalycium-baldianum.jpg" width="500" height="389" loading="lazy" alt="Deep wine-red flower of Gymnocalycium baldianum"></div>
             <h3 data-i18n="p8.name">Dwarf Chin</h3>
             <p class="latin">Gymnocalycium baldianum</p>
-            <p data-i18n="p8.desc">A compact, dark green globe famous for its deep wine-red flowers. It blooms while still young.</p>
+            <p class="desc" data-i18n="p8.desc">A compact, dark green globe famous for its deep wine-red flowers. It blooms while still young.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.gymno">Gymnocalycium</span>
-            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+            <div><span class="tag" data-i18n="filter.gymno">Gymnocalycium</span><span class="tag" data-i18n="filter.easy">Beginner friendly</span></div>
           </article>
 
-          <article class="card reveal" data-tags="gymnocalycium" style="--accent:#2bb673">
+          <article class="card reveal group flex flex-col" data-tags="gymnocalycium">
             <div class="card-art"><img src="images/gymnocalycium-saglionis.jpg" width="500" height="370" loading="lazy" alt="Gymnocalycium saglionis with curved red-brown spines and three white flowers"></div>
             <h3 data-i18n="p9.name">Giant Chin</h3>
             <p class="latin">Gymnocalycium saglionis</p>
-            <p data-i18n="p9.desc">The big one of the family, with curved red-brown spines and a ring of white to pale pink flowers.</p>
+            <p class="desc" data-i18n="p9.desc">The big one of the family, with curved red-brown spines and a ring of white to pale pink flowers.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.gymno">Gymnocalycium</span>
+            <div><span class="tag" data-i18n="filter.gymno">Gymnocalycium</span></div>
           </article>
 
-          <article class="card reveal" data-tags="gymnocalycium easy" style="--accent:#9673ff">
+          <article class="card reveal group flex flex-col" data-tags="gymnocalycium easy">
             <div class="card-art"><img src="images/gymnocalycium-horstii.jpg" width="500" height="375" loading="lazy" alt="Gymnocalycium horstii, a glossy green globe with two large pink flowers"></div>
             <h3 data-i18n="p10.name">Horst's Chin</h3>
             <p class="latin">Gymnocalycium horstii</p>
-            <p data-i18n="p10.desc">A glossy, bright green globe with large pink to lilac flowers. Easy-going and quick to bloom.</p>
+            <p class="desc" data-i18n="p10.desc">A glossy, bright green globe with large pink to lilac flowers. Easy-going and quick to bloom.</p>
             <p class="price">฿XXX</p> <!-- TODO: price -->
-            <span class="tag" data-i18n="filter.gymno">Gymnocalycium</span>
-            <span class="tag" data-i18n="filter.easy">Beginner friendly</span>
+            <div><span class="tag" data-i18n="filter.gymno">Gymnocalycium</span><span class="tag" data-i18n="filter.easy">Beginner friendly</span></div>
           </article>
         </div>
 
-        <p class="col-note reveal" data-i18n="col.note">Photos show each variety. Every plant is unique, so ask us on LINE for a photo of the one you will receive.</p>
+        <p class="reveal mt-14 max-w-[40em] text-sm text-muted" data-i18n="col.note">Photos show each variety. Every plant is unique, so ask us on LINE for a photo of the one you will receive.</p>
       </div>
     </section>
 
     <!-- ===== How to order ===== -->
     <!-- TODO: replace the [bracketed] and X placeholders here AND in script.js (keys order.*) -->
-    <section class="section order" id="order">
-      <div class="container">
-        <div class="section-head reveal">
+    <section class="bg-sand-50 py-20 md:py-28" id="order">
+      <div class="mx-auto w-[min(1180px,100%-40px)]">
+        <div class="reveal mb-12 max-w-2xl">
           <p class="eyebrow" data-i18n="order.eyebrow">Easy ordering</p>
-          <h2 data-i18n="order.title">How to order</h2>
-          <p class="lead" data-i18n="order.lead">Four simple steps from our garden to your door.</p>
+          <h2 class="section-title mb-4" data-i18n="order.title">How to order</h2>
+          <p class="lead m-0" data-i18n="order.lead">Four simple steps from our garden to your door.</p>
         </div>
-        <ol class="steps">
-          <li class="step reveal" style="--accent:#ff4f8b">
-            <span class="step-num">1</span>
+        <ol class="m-0 grid list-none gap-8 p-0 sm:grid-cols-2 lg:grid-cols-4 [&_h3]:mb-2 [&_h3]:text-lg">
+          <li class="step reveal">
+            <span class="step-num">01</span>
             <h3 data-i18n="order.1.t">Choose your cactus</h3>
             <p data-i18n="order.1.d">Browse the collection and note the ones you love.</p>
           </li>
-          <li class="step reveal" style="--accent:#2bb673">
-            <span class="step-num">2</span>
+          <li class="step reveal">
+            <span class="step-num">02</span>
             <h3 data-i18n="order.2.t">Message us on LINE</h3>
             <p data-i18n="order.2.d">Send us the names. We will confirm the price, stock and shipping cost.</p>
           </li>
-          <li class="step reveal" style="--accent:#ffd23f">
-            <span class="step-num">3</span>
+          <li class="step reveal">
+            <span class="step-num">03</span>
             <h3 data-i18n="order.3.t">Make payment</h3>
             <p data-i18n="order.3.d">Pay by [payment method] and send us the payment slip.</p>
           </li>
-          <li class="step reveal" style="--accent:#7b4dff">
-            <span class="step-num">4</span>
+          <li class="step reveal">
+            <span class="step-num">04</span>
             <h3 data-i18n="order.4.t">Receive your cactus</h3>
             <p data-i18n="order.4.d">We pack it carefully and ship within [X] days.</p>
           </li>
         </ol>
 
-        <dl class="info-grid reveal">
-          <div class="info" style="--accent:#00b8d9">
+        <dl class="reveal mt-14 mb-0 grid overflow-hidden rounded-3xl border border-sand-200 bg-sand-100 sm:grid-cols-2 lg:grid-cols-4 [&>div]:border-sand-200 [&>div]:p-6 [&>div:not(:last-child)]:border-b sm:[&>div:not(:last-child)]:border-b-0 sm:[&>div:nth-child(-n+2)]:border-b lg:[&>div:nth-child(-n+2)]:border-b-0 sm:[&>div:nth-child(odd)]:border-r lg:[&>div:not(:last-child)]:border-r [&_dt]:text-sm [&_dt]:text-muted [&_dd]:m-0 [&_dd]:mt-1 [&_dd]:font-serif [&_dd]:text-lg">
+          <div>
             <dt data-i18n="order.area.t">Delivery area</dt>
             <dd data-i18n="order.area.d">[delivery area]</dd>
           </div>
-          <div class="info" style="--accent:#ff9f1c">
+          <div>
             <dt data-i18n="order.ship.t">Shipping</dt>
             <dd data-i18n="order.ship.d">฿XX via [courier name]</dd>
           </div>
-          <div class="info" style="--accent:#2bb673">
+          <div>
             <dt data-i18n="order.time.t">Delivery time</dt>
             <dd data-i18n="order.time.d">X–X days</dd>
           </div>
-          <div class="info" style="--accent:#ff4f8b">
+          <div>
             <dt data-i18n="order.pay.t">Payment</dt>
             <dd data-i18n="order.pay.d">[bank transfer / PromptPay]</dd>
           </div>
@@ -288,30 +258,30 @@
     </section>
 
     <!-- ===== Care tips ===== -->
-    <section class="section care" id="care">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="care.eyebrow">Care made simple</p>
-          <h2 data-i18n="care.title">Four easy steps to a happy cactus</h2>
+    <section class="bg-cactus-800 py-20 text-sand-50 md:py-28" id="care">
+      <div class="mx-auto w-[min(1180px,100%-40px)]">
+        <div class="reveal mb-12 max-w-2xl">
+          <p class="eyebrow text-clay-100!" data-i18n="care.eyebrow">Care made simple</p>
+          <h2 class="section-title m-0 text-sand-50!" data-i18n="care.title">Four easy steps to a happy cactus</h2>
         </div>
-        <ol class="steps">
-          <li class="step reveal" style="--accent:#ffd23f">
-            <span class="step-num">1</span>
+        <ol class="m-0 grid list-none gap-8 p-0 sm:grid-cols-2 lg:grid-cols-4 [&_h3]:mb-2 [&_h3]:text-lg [&_.step-num]:text-clay-100">
+          <li class="step reveal">
+            <span class="step-num">01</span>
             <h3 data-i18n="care.1.t">Lots of light</h3>
             <p data-i18n="care.1.d">Place it near a bright window. Most cacti enjoy at least 4 hours of sun a day.</p>
           </li>
-          <li class="step reveal" style="--accent:#00b8d9">
-            <span class="step-num">2</span>
+          <li class="step reveal">
+            <span class="step-num">02</span>
             <h3 data-i18n="care.2.t">Water less, not more</h3>
             <p data-i18n="care.2.d">Water only when the soil is completely dry. In the rainy season, water even less.</p>
           </li>
-          <li class="step reveal" style="--accent:#ff9f1c">
-            <span class="step-num">3</span>
+          <li class="step reveal">
+            <span class="step-num">03</span>
             <h3 data-i18n="care.3.t">Gritty soil</h3>
             <p data-i18n="care.3.d">Use a fast-draining cactus mix so the roots never sit in water.</p>
           </li>
-          <li class="step reveal" style="--accent:#ff4f8b">
-            <span class="step-num">4</span>
+          <li class="step reveal">
+            <span class="step-num">04</span>
             <h3 data-i18n="care.4.t">A pot with a hole</h3>
             <p data-i18n="care.4.d">A drainage hole lets extra water escape and keeps your cactus healthy.</p>
           </li>
@@ -320,17 +290,15 @@
     </section>
 
     <!-- ===== About ===== -->
-    <section class="section" id="about">
-      <div class="container about-grid">
-        <div class="about-badge reveal" aria-hidden="true">
-          <div class="badge-ring">
-            <span>Wonderful</span>
-            <strong>Cactus</strong>
-          </div>
+    <section class="py-20 md:py-28" id="about">
+      <div class="mx-auto grid w-[min(1180px,100%-40px)] items-center gap-12 md:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+        <!-- TODO: swap in a photo of your own plants or growing space when you have one -->
+        <div class="reveal order-2 mx-auto aspect-[3/4] w-full max-w-[420px] overflow-hidden rounded-[2rem] bg-sand-200 md:order-none">
+          <img class="h-full w-full object-cover object-[50%_20%]" src="images/astrophytum-ornatum.jpg" width="960" height="808" loading="lazy" alt="Astrophytum ornatum, a tall ribbed column with silver bands and golden spines">
         </div>
-        <div class="about-text reveal">
+        <div class="reveal [&_p:not(.eyebrow)]:mb-4 [&_p:not(.eyebrow)]:text-muted">
           <p class="eyebrow" data-i18n="about.eyebrow">Our story</p>
-          <h2 data-i18n="about.title">Grown with love, shared with joy</h2>
+          <h2 class="section-title mb-6" data-i18n="about.title">Grown with love, shared with joy</h2>
           <p data-i18n="about.p1">Wonderful Cactus started with a small collection and a big love for two families of tough, beautiful plants: Astrophytum and Gymnocalycium. Today we choose every cactus by hand and pair it with a bright, happy pot.</p>
           <p data-i18n="about.p2">Whether it is your very first plant or you are growing a collection, we are here to help you find the right one and keep it thriving.</p>
         </div>
@@ -339,13 +307,13 @@
 
     <!-- ===== FAQ ===== -->
     <!-- TODO: replace the [bracketed] and X placeholders here AND in script.js (keys faq.*) -->
-    <section class="section faq" id="faq">
-      <div class="container faq-wrap">
-        <div class="section-head reveal">
+    <section class="bg-sand-50 py-20 md:py-28" id="faq">
+      <div class="mx-auto grid w-[min(1180px,100%-40px)] gap-10 md:grid-cols-[1fr_2fr]">
+        <div class="reveal">
           <p class="eyebrow" data-i18n="faq.eyebrow">Good to know</p>
-          <h2 data-i18n="faq.title">Frequently asked questions</h2>
+          <h2 class="section-title m-0" data-i18n="faq.title">Frequently asked questions</h2>
         </div>
-        <div class="faq-list">
+        <div class="border-t border-sand-300 [&>details]:border-b [&>details]:border-sand-300">
           <details class="faq-item reveal">
             <summary data-i18n="faq.1.q">What if my cactus arrives damaged?</summary>
             <p data-i18n="faq.1.a">Send us a photo of the parcel and the plant within [X] days of delivery, and we will [replace it / refund you].</p>
@@ -371,48 +339,49 @@
     </section>
 
     <!-- ===== Contact ===== -->
-    <section class="section contact" id="contact">
-      <div class="container contact-grid">
-        <div class="contact-text reveal">
+    <section class="py-20 md:py-28" id="contact">
+      <div class="mx-auto grid w-[min(1180px,100%-40px)] items-start gap-12 md:grid-cols-2 lg:gap-20">
+        <div class="reveal [&_p:not(.eyebrow)]:mb-4 [&_p:not(.eyebrow)]:text-muted">
           <p class="eyebrow" data-i18n="contact.eyebrow">Say hello</p>
-          <h2 data-i18n="contact.title">Ready to bring one home?</h2>
+          <h2 class="section-title mb-6" data-i18n="contact.title">Ready to bring one home?</h2>
           <p data-i18n="contact.lead">Send us a message and we will help you choose the right cactus, check prices and arrange delivery.</p>
           <!-- TODO: replace these placeholders with real contact details -->
-          <ul class="contact-list">
-            <li><span class="dot dot-teal"></span><span data-i18n="contact.line">LINE: @your-line-id</span></li>
-            <li><span class="dot dot-pink"></span><span data-i18n="contact.fb">Facebook: Wonderful Cactus</span></li>
-            <li><span class="dot dot-orange"></span><span data-i18n="contact.phone">Phone: 0XX-XXX-XXXX</span></li>
+          <ul class="mt-8 mb-0 grid list-none gap-3 p-0 [&_li]:flex [&_li]:items-center [&_li]:gap-3">
+            <li><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="contact.line">LINE: @your-line-id</span></li>
+            <li><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="contact.fb">Facebook: Wonderful Cactus</span></li>
+            <li><span class="size-1.5 flex-none rounded-full bg-clay-500"></span><span data-i18n="contact.phone">Phone: 0XX-XXX-XXXX</span></li>
           </ul>
         </div>
 
-        <form class="contact-form reveal" novalidate>
-          <label>
+        <form class="contact-form reveal grid gap-5 rounded-3xl border border-sand-200 bg-sand-50 p-6 sm:p-8" novalidate>
+          <label class="field">
             <span data-i18n="form.name">Your name</span>
             <input type="text" name="name" required autocomplete="name">
           </label>
-          <label>
+          <label class="field">
             <span data-i18n="form.contact">Phone or LINE ID</span>
             <input type="text" name="contact" required>
           </label>
-          <label>
+          <label class="field">
             <span data-i18n="form.message">Message</span>
             <textarea name="message" rows="4" required></textarea>
           </label>
-          <button type="submit" class="btn btn-primary" data-i18n="form.send">Send message</button>
-          <p class="form-note" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn btn-primary cursor-pointer justify-self-start" data-i18n="form.send">Send message</button>
+          <p class="form-note m-0 min-h-[1.5em] text-sm text-cactus-700" role="status" aria-live="polite"></p>
         </form>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> Wonderful Cactus. <span data-i18n="footer.rights">All rights reserved.</span></p>
-      <a href="#top" data-i18n="footer.top">Back to top ↑</a>
+  <!-- Extra bottom space so the floating LINE button never covers footer links -->
+  <footer class="bg-cactus-900 pt-8 pb-24 text-sm text-sand-50/75">
+    <div class="mx-auto flex w-[min(1180px,100%-40px)] flex-wrap justify-between gap-3 [&_a]:no-underline">
+      <p class="m-0">© <span id="year"></span> Wonderful Cactus. <span data-i18n="footer.rights">All rights reserved.</span></p>
+      <a class="text-clay-100 hover:text-sand-50" href="#top" data-i18n="footer.top">Back to top ↑</a>
       <!-- Credits are required by the CC BY / CC BY-SA licences. Remove a line only when you replace that photo with your own. -->
-      <details class="credits">
-        <summary data-i18n="footer.credits">Photo credits</summary>
-        <ul>
+      <details class="basis-full text-xs">
+        <summary class="w-fit cursor-pointer" data-i18n="footer.credits">Photo credits</summary>
+        <ul class="mt-2.5 mb-0 grid gap-1 pl-5 [&_a]:underline">
           <li>Star Cactus: Konstantin A. Kraevsky, <a href="https://commons.wikimedia.org/wiki/File:Astrophytum_asterias_flower.jpg" target="_blank" rel="noopener">public domain</a></li>
           <li>Super Kabuto: Resenter1, <a href="https://commons.wikimedia.org/wiki/File:Astrophytum_asterias_cv._superkabuto_(explore)_-_Flickr_-_Resenter1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
           <li>Bishop's Cap: Amante Darmanin, <a href="https://commons.wikimedia.org/wiki/File:Astrophytum_myriostigma_(5699249929).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></li>
@@ -429,11 +398,12 @@
   </footer>
 
   <!-- Floating LINE button. TODO: replace @your-line-id with the real LINE ID -->
-  <a class="line-fab" href="https://line.me/R/ti/p/@your-line-id" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true">
+  <a class="fixed right-5 bottom-5 z-60 flex items-center gap-2 rounded-full bg-cactus-700 py-3 pr-5 pl-4 text-sand-50 no-underline shadow-lg shadow-cactus-900/25 transition hover:-translate-y-0.5 hover:bg-cactus-800 max-[520px]:p-3.5" href="https://line.me/R/ti/p/@your-line-id" target="_blank" rel="noopener">
+    <svg class="size-6" viewBox="0 0 24 24" aria-hidden="true">
       <path d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6c1.4-1.6 2-3.2 2-4.8C22 6.6 17.5 3 12 3z" fill="currentColor"/>
     </svg>
-    <span data-i18n="fab.line">Chat on LINE</span>
+    <!-- Icon-only on small phones; the label stays for screen readers -->
+    <span class="max-[520px]:sr-only" data-i18n="fab.line">Chat on LINE</span>
   </a>
 
   <script src="script.js"></script>

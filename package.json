@@ -1,0 +1,23 @@
+{
+  "name": "wonderful-cactus",
+  "version": "1.0.0",
+  "description": "Wonderful Cactus landing page",
+  "scripts": {
+    "build": "tailwindcss -i src/input.css -o assets/site.css --minify",
+    "dev": "tailwindcss -i src/input.css -o assets/site.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/9taothong/wonderful-cactus.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/9taothong/wonderful-cactus/issues"
+  },
+  "homepage": "https://github.com/9taothong/wonderful-cactus#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true
+}

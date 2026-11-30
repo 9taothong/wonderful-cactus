@@ -1,0 +1,103 @@
+/* Wonderful Cactus: Tailwind source. Edit this or the classes in index.html, then run `npm run build`.
+   The built file is assets/site.css (committed, because GitHub Pages serves the repo as-is). */
+@import "tailwindcss";
+
+@source "../index.html";
+@source "../script.js";
+
+@theme {
+  /* Calm botanical palette: warm sand, deep cactus green, one terracotta accent */
+  --color-sand-50: #fbf9f5;
+  --color-sand-100: #f6f2ea;
+  --color-sand-200: #ebe4d6;
+  --color-sand-300: #ddd3c1;
+
+  --color-cactus-50: #eef3ee;
+  --color-cactus-100: #dce7dd;
+  --color-cactus-600: #3d7457;
+  --color-cactus-700: #2f5d46;
+  --color-cactus-800: #244836;
+  --color-cactus-900: #1a3527;
+
+  --color-clay-100: #f6e4da;
+  --color-clay-500: #c4673f;
+  --color-clay-600: #a85531;
+
+  --color-ink: #1f2a24;
+  --color-muted: #5d6760;
+
+  --font-serif: "Noto Serif Thai", ui-serif, Georgia, serif;
+  --font-sans: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body { @apply bg-sand-100 font-sans font-light text-ink antialiased; font-size: 1.05rem; line-height: 1.7; }
+  /* Thai reads better slightly larger with more line height */
+  html[lang="th"] body { font-size: 1.1rem; line-height: 1.85; }
+  h1, h2, h3 { @apply font-serif font-medium text-balance; line-height: 1.25; }
+  html[lang="th"] :is(h1, h2, h3) { line-height: 1.45; }
+  :focus-visible { @apply outline-2 outline-offset-3 outline-clay-500; }
+}
+
+/* Repeated pieces of the static page (there is no templating, so these keep the markup readable) */
+@layer components {
+  .eyebrow { @apply mb-4 text-sm font-medium tracking-[0.14em] text-clay-600 uppercase; }
+  html[lang="th"] .eyebrow { letter-spacing: 0.02em; }
+  .section-title { @apply text-3xl text-ink sm:text-4xl lg:text-[2.75rem]; }
+  .lead { @apply max-w-[34em] text-lg text-muted; }
+
+  .btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-base font-medium no-underline transition duration-200; }
+  .btn-primary { @apply bg-cactus-700 text-sand-50 hover:bg-cactus-800; }
+  .btn-ghost { @apply border border-ink/25 text-ink hover:border-ink hover:bg-ink hover:text-sand-50; }
+
+  .chip { @apply cursor-pointer rounded-full border border-sand-300 bg-sand-50 px-4 py-1.5 text-sm text-ink transition hover:border-cactus-700; }
+  .chip.is-active { @apply border-cactus-700 bg-cactus-700 text-sand-50; }
+
+  .card-art { @apply mb-5 aspect-[4/3] overflow-hidden rounded-2xl bg-sand-200; }
+  .card-art img { @apply h-full w-full object-cover transition duration-500 group-hover:scale-[1.04]; }
+  .latin { @apply mb-3 text-sm text-muted italic; }
+  .price { @apply mt-auto mb-3 text-xl font-medium text-cactus-700; }
+  .tag { @apply mr-1 mb-1 inline-block rounded-full border border-sand-300 px-3 py-0.5 text-xs text-muted; }
+
+  .step { @apply border-t border-current/15 pt-6; }
+  .step-num { @apply mb-4 block font-serif text-3xl text-clay-500; }
+  .step p { @apply m-0 opacity-75; }
+
+  .faq-item summary { @apply flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-serif text-lg font-medium; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  /* A "+" drawn with two bars, so it looks the same in every font; rotates into "×" when open */
+  .faq-item summary::after {
+    content: ""; flex: none; width: 2rem; height: 2rem; border-radius: 9999px;
+    background:
+      linear-gradient(var(--color-cactus-700), var(--color-cactus-700)) center / 12px 1.5px no-repeat,
+      linear-gradient(var(--color-cactus-700), var(--color-cactus-700)) center / 1.5px 12px no-repeat,
+      var(--color-cactus-50);
+    transition: transform 0.25s;
+  }
+  .faq-item[open] summary::after { transform: rotate(45deg); }
+  .faq-item p { @apply m-0 max-w-[40em] pb-6 text-muted; }
+
+  .field { @apply grid gap-1.5 text-sm font-medium; }
+  .field input, .field textarea {
+    @apply w-full resize-y rounded-xl border border-sand-300 bg-sand-50 px-4 py-3 text-base font-light text-ink transition focus:border-cactus-700 focus:outline-none;
+  }
+  .field .is-invalid { @apply border-clay-500; }
+}
+
+/* Words highlighted in a heading (kept as "rainbow" because script.js uses it in the Thai title) */
+.rainbow { @apply text-cactus-700; }
+
+/* States toggled by script.js */
+.card.is-hidden { display: none; }
+.form-note.is-error { @apply text-clay-600; }
+
+/* Scroll reveal: only hidden when JS is running, so the page still shows without it */
+.js .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
